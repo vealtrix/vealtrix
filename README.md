@@ -1,13 +1,30 @@
-![Vealtrix — What doesn’t exist, I build.](./vealtrix.png)
+## Hi, I'm Evie Morales 👋
 
-## Hi, I’m Evie Morales 👋
+Entrepreneur, Python learner and technology enthusiast.
 
-I’m learning Python by building home automations. I use Home Assistant to test ideas, and I write down what works, what breaks, and what I change along the way.
+I'm building practical software and intelligent systems to solve real-world problems, combining business experience, curiosity, experimentation and continuous learning.
 
-### My first experiment 🐾
+### 🚀 What I'm building
 
-**Can a reminder know when to stay quiet?**
+**EM Dance Academy Manager**
 
-I’m starting with a simple reminder to refresh my cats’ water. The next step is to add a button that records when I’ve done it, so Home Assistant can skip the reminder that day.
+A Python-based application designed to solve real operational challenges within my own business, combining product design, business logic and role-based workflows.
 
-**Tools** · Home Assistant · YAML · Python
+**Vealtrix Home**
+
+A smart home laboratory focused on home automation, voice control and intelligent systems using Home Assistant.
+
+### 🛠️ Technologies & interests
+
+Python · YAML · Home Assistant · Git · GitHub · AI · IoT · Software Development
+
+### 🌱 Currently learning
+
+- Python and software architecture
+- Automation and system integration
+- Testing and clean code
+- Building technology around real-world needs
+
+---
+
+*What doesn't exist, I build.*
