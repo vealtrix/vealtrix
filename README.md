@@ -18,7 +18,7 @@ A smart home laboratory focused on home automation, voice control and intelligen
 
 ### 🛠️ Technologies & interests
 
-Python · YAML · Home Assistant · Git · GitHub · AI · IoT · Software Development
+Python · YAML · Home Assistant · Git · GitHub · AI · IoT · Software Development · Docker Linux · DevOps
 
 ### 🌱 Currently learning
 
