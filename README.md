@@ -1,3 +1,5 @@
+![Vealtrix — What doesn't exist, I build.](./vealtrix.png)
+
 ## Hi, I'm Evie Morales 👋
 
 Entrepreneur, Python learner and technology enthusiast.
