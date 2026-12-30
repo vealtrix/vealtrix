@@ -16,6 +16,12 @@ A Python-based application designed to solve real operational challenges within 
 
 A smart home laboratory focused on home automation, voice control and intelligent systems using Home Assistant.
 
+**Vealtrix Python Lab**
+
+A hands-on learning laboratory focused on Python, business logic, practical experiments, unit testing and continuous improvement.
+
+[Explore the project](https://github.com/vealtrix/vealtrix-python-lab)
+
 ### 🛠️ Technologies & interests
 
 Python · YAML · Home Assistant · Git · GitHub · AI · IoT · Software Development · Docker · Linux · DevOps
